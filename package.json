@@ -21,10 +21,10 @@
     "Indobase": "bin/Indobase"
   },
   "dependencies": {
-    "bin-links": "^6.0.0",
-    "https-proxy-agent": "^7.0.2",
+    "bin-links": "^7.0.0",
+    "https-proxy-agent": "^9.0.0",
     "node-fetch": "^3.3.2",
-    "tar": "7.5.11"
+    "tar": "7.5.15"
   },
   "release": {
     "branches": [
